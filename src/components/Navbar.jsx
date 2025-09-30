@@ -1,18 +1,19 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 
-const Navbar = () => {
+export default function Navbar() {
   return (
-    <nav style={{ padding: "10px", background: "#222", color: "#fff" }}>
-      <Link to="/" style={{ margin: "10px", color: "#fff", textDecoration: "none" }}>
-        Inicio
-      </Link>
-      <Link to="/contacto" style={{ margin: "10px", color: "#fff", textDecoration: "none" }}>
-        Contacto
-      </Link>
+    <nav
+      style={{
+        display: "flex",
+        gap: "20px",
+        padding: "10px",
+        background: "#eee",
+      }}
+    >
+      <Link to="/">Inicio</Link>
+      <Link to="/contacto">Contacto</Link>
+      <Link to="/servicios">Servicios</Link> {/* Nuevo link */}
     </nav>
   );
-};
-
-export default Navbar;
+}
